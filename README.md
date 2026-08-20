@@ -27,6 +27,7 @@ Your tree should look like:
 ```
 
 The v3.0 image has already been pulled and is cached in the shared group data directory:
+**Download the image from https://mcd-wiki.web.cern.ch/software/install/v3-1/ and move it to mucoll-slurm and name it mucoll-sim-ubuntu24:main.sif
 
 ```
 /oscar/data/mleblan6/mucoll/mucoll-sim-ubuntu24:v3.0.sif

@@ -56,6 +56,12 @@ PROCESSES = {
         ),
         "workdir":  os.path.join(GRIDPACK_DIR, "grid_mumu_ZZZ_hadrons"),
     },
+        "ZH": {
+        "sin_template": os.path.join(
+            WHIZARD_SIN_DIR, "mumu_ZH_bbbb_whizard_10TeV.gridpack.sin"
+        ),
+        "workdir":  os.path.join(GRIDPACK_DIR, "grid_mumu_ZH_bbbb_whizard"),
+    },
 }
 
 os.makedirs(LOG_DIR, exist_ok=True)

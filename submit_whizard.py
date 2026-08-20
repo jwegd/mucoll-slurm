@@ -14,13 +14,14 @@ import os
 import slurm_common as sc
 
 # =============================== EDIT ME ====================================
-NUM_JOBS = 10
-NEVENTS_PER_JOB = 100
+NUM_JOBS = 5
+NEVENTS_PER_JOB = 2
 
-# Which signal processes to run. Comment a line out to skip it.
+# Which signal processes to run. Comment a line out to skip it. ZH gridpack works but not the chain
 PROCESSES = [
-    ("WWZ", "chains/run_chain_WWZ_hadronic.sh"),
+    # ("WWZ", "chains/run_chain_WWZ_hadronic.sh"),
     # ("ZZZ", "chains/run_chain_ZZZ_hadronic.sh"),
+    ("ZH", "chains/run_chain_pythia_ZH.sh"),
 ]
 
 # Pre-computed Whizard VAMP grids (from make_gridpack.py). Leave "" to run the
